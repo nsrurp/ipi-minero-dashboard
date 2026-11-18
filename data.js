@@ -1,90 +1,114 @@
 /* ============================================================
    MACH — IPI Minero Argentina · DATOS
    Este archivo es el ÚNICO que se actualiza mensualmente.
-   Generado: 2026-10-18 · Último dato INDEC: Agosto 2026 · Novedades: Junio–Agosto 2026
+   Generado: 2026-11-18 · Último dato INDEC: Septiembre 2026 · Novedades: Agosto–Octubre 2026
 ============================================================ */
 window.MACH_DATA = {
-  ultimoDato: "Agosto 2026",
-  anualNota: "*2026: promedio ene–ago",
+  ultimoDato: "Septiembre 2026",
+  anualNota: "*2026: promedio ene–sep",
 
-  months: ["Feb 2024","Mar 2024","Abr 2024","May 2024","Jun 2024","Jul 2024","Ago 2024","Sep 2024","Oct 2024","Nov 2024","Dic 2024","Ene 2025","Feb 2025","Mar 2025","Abr 2025","May 2025","Jun 2025","Jul 2025","Ago 2025","Sep 2025","Oct 2025","Nov 2025","Dic 2025","Ene 2026","Feb 2026","Mar 2026","Abr 2026","May 2026","Jun 2026","Jul 2026","Ago 2026"],
-  ipiGeneral: [123.4,129.8,128.7,134.1,125.1,130.6,132.7,133.7,135.4,130.9,135.3,133.0,125.0,132.6,130.3,134.4,133.6,140.8,138.0,136.4,141.1,133.8,142.1,140.7,129.5,147.0,142.9,147.1,148.9,146.3,149.6],
-  ipiVar: [13.8,5.4,10.1,8.8,3.4,4.8,2.2,4.7,4.7,4.1,0.3,2.9,1.4,2.2,1.3,0.2,6.8,7.8,4.0,2.0,4.2,2.2,5.1,5.7,3.6,10.9,9.6,9.4,11.4,3.9,8.4],
-  petroleo: [124.9,134.9,131.1,136.1,127.3,134.6,141.6,141.3,146.4,144.8,150.9,148.8,134.1,149.0,143.0,148.9,149.3,160.3,162.7,160.7,169.5,163.5,173.1,174.2,155.5,173.2,170.5,178.1,174.0,181.2,186.1],
-  gas: [103.7,111.3,109.0,124.2,118.1,125.6,126.5,117.8,110.1,101.8,102.9,114.5,108.1,110.6,109.4,122.1,127.5,132.9,130.7,110.9,102.5,97.8,108.9,108.9,104.7,117.3,112.5,129.4,127.8,131.0,128.5],
-  metaliferos: [49.8,60.2,58.0,58.1,60.9,55.1,57.5,64.0,72.3,71.7,75.0,57.0,45.5,57.4,50.6,58.1,57.0,60.0,59.4,56.1,61.1,60.5,53.7,52.4,45.6,62.5,57.2,60.0,58.5,53.3,48.7],
-  plataOro: [118.9,137.3,134.9,140.8,151.4,129.7,138.2,156.9,162.0,168.0,171.9,147.4,116.1,134.6,107.8,147.2,141.4,147.5,153.5,142.5,141.6,136.9,119.2,127.1,116.5,147.7,125.9,155.4,154.7,135.4,114.8],
-  litioIdx: [177.5,219.0,213.3,218.8,279.7,228.2,243.3,275.9,321.8,356.3,382.9,320.2,320.0,315.3,301.4,343.0,323.4,367.4,363.2,409.0,464.1,470.2,520.8,481.1,402.5,536.7,539.6,539.7,522.3,407.0,407.3],
-  litioTons: [3869,4806,3803,3983,6069,4991,5722,6396,6862,6759,7502,7793,7467,7371,7148,7965,7536,8137,7892,9202,10709,11244,12967,11876,9270,11508,11466,11562,11987,9432,8583],
+  months: ["Feb 2024","Mar 2024","Abr 2024","May 2024","Jun 2024","Jul 2024","Ago 2024","Sep 2024","Oct 2024","Nov 2024","Dic 2024","Ene 2025","Feb 2025","Mar 2025","Abr 2025","May 2025","Jun 2025","Jul 2025","Ago 2025","Sep 2025","Oct 2025","Nov 2025","Dic 2025","Ene 2026","Feb 2026","Mar 2026","Abr 2026","May 2026","Jun 2026","Jul 2026","Ago 2026","Sep 2026"],
+  ipiGeneral: [123.4,129.8,128.7,134.1,125.1,130.6,132.7,133.7,135.4,130.9,135.3,133.0,125.0,132.6,130.3,134.4,133.6,140.8,138.0,136.4,141.1,133.8,142.1,140.7,129.5,147.0,142.9,147.1,149.0,146.4,149.6,146.2],
+  ipiVar: [13.8,5.4,10.1,8.8,3.4,4.8,2.2,4.7,4.7,4.1,0.3,2.9,1.4,2.2,1.3,0.2,6.8,7.8,4.0,2.0,4.2,2.2,5.1,5.7,3.6,10.9,9.7,9.4,11.5,4.0,8.4,7.1],
+  petroleo: [124.9,134.9,131.1,136.1,127.3,134.6,141.6,141.3,146.4,144.8,150.9,148.8,134.1,149.0,143.0,148.9,149.3,160.3,162.7,160.7,169.5,163.5,173.1,174.2,155.5,173.2,170.5,178.1,174.2,181.2,186.1,185.8],
+  gas: [103.7,111.3,109.0,124.2,118.1,125.6,126.5,117.8,110.1,101.8,102.9,114.5,108.1,110.6,109.4,122.1,127.5,132.9,130.7,110.9,102.5,97.8,108.9,108.9,104.7,117.3,112.5,129.4,127.8,131.0,128.5,114.3],
+  metaliferos: [49.8,60.2,58.0,58.1,60.9,55.1,57.5,64.0,72.3,71.7,75.0,57.0,45.5,57.4,50.6,58.1,57.0,60.0,59.4,56.1,61.1,60.5,53.7,52.4,45.6,62.5,57.2,60.0,58.5,53.3,48.7,46.0],
+  plataOro: [118.9,137.3,134.9,140.8,151.4,129.7,138.2,156.9,162.0,168.0,171.9,147.4,116.1,134.6,107.8,147.2,141.4,147.5,153.5,142.5,141.6,136.9,119.2,127.1,116.5,147.7,125.9,155.4,154.7,135.4,114.8,108.7],
+  litioIdx: [177.5,219.0,213.3,218.8,279.7,228.2,243.3,275.9,321.8,356.3,382.9,320.2,320.0,315.3,301.4,343.0,323.4,367.4,363.2,409.0,464.1,470.2,520.8,481.1,402.5,536.7,539.6,539.7,522.3,407.0,407.3,473.3],
+  litioTons: [3869,4806,3803,3983,6069,4991,5722,6396,6862,6759,7502,7793,7467,7371,7148,7965,7536,8137,7892,9202,10709,11244,12967,11876,9270,11508,11466,11562,11987,9432,8583,9798],
 
   anualYears: [2017,2018,2019,2020,2021,2022,2023,2024,2025,"2026*"],
-  anualVals: [100.0,104.4,107.3,87.9,99.2,112.1,123.5,130.7,135.1,144.0],
+  anualVals: [100.0,104.4,107.3,87.9,99.2,112.1,123.5,130.7,135.1,144.3],
 
-  subsectores: { label: "Índice Ago 2026", data: [186.1,128.5,114.8,48.7,407.3] },
+  subsectores: { label: "Índice Sep 2026", data: [185.8,114.3,108.7,46.0,473.3] },
 
   kpis: {
     tab0a: [
-      {label:"IPI General", value:"149.6", bar:"navy", sub:"IPI General — Ago 2026<br>Base 2016 = 100 · Nuevo máximo histórico", badge:{cls:"green",text:"▲ +8.4% i.a."}},
-      {label:"Exportaciones", value:"USD 3.934M", small:true, bar:"green", sub:"Exportaciones 5M 2026 — récord histórico<br>vs USD 2.238M en 5M 2025", badge:{cls:"green",text:"▲ +75.8%"}},
-      {label:"Empleo", value:"40.040", small:true, bar:"navy", sub:"Empleo directo formal — Feb 2026<br>999 empresas mineras activas", badge:{cls:"green",text:"▲ +0.5% i.a."}},
+      {label:"IPI General", value:"146.2", bar:"navy", sub:"IPI General — Sep 2026<br>Base 2016 = 100 · Máximo histórico: 149.6 (ago)", badge:{cls:"green",text:"▲ +7.1% i.a."}},
+      {label:"Exportaciones", value:"USD 6.723M", small:true, bar:"green", sub:"Exportaciones 9M 2026 — récord histórico<br>Ya superan en 11% todo 2025", badge:{cls:"green",text:"▲ +59.3% i.a."}},
+      {label:"Empleo", value:"40.141", small:true, bar:"navy", sub:"Empleo directo formal — Mar 2026<br>993 empresas mineras activas", badge:{cls:"green",text:"▲ +1.2% i.a."}},
       {label:"Inversión 2025", value:"USD 4.026M", small:true, bar:"amber", sub:"Inversión proyectada 2025<br>vs USD 3.986M en 2024", badge:{cls:"green",text:"▲ +1,0%"}}
     ],
     tab0b: [
-      {label:"Peso Exportador", value:"10,0%", small:true, bar:"green", sub:"Participación minera en exportaciones<br>totales argentinas — 5M 2026", badge:{cls:"green",text:"▲ 7,6% en mayo"}},
+      {label:"Peso Exportador", value:"8,8%", small:true, bar:"green", sub:"Participación minera en exportaciones<br>totales argentinas — 9M 2026 (7,2% en sep)", badge:{cls:"green",text:"▲ Récord ene–sep"}},
       {label:"Litio — Récord", value:"12.967 t", small:true, bar:"teal", sub:"Dic 2025 — máximo histórico", badge:{cls:"green",text:"▲ +235% vs Feb 2024"}},
-      {label:"Petróleo", value:"186.1", bar:"amber", sub:"Índice Petróleo Ago 2026<br>Nuevo pico histórico", badge:{cls:"green",text:"▲ +14.4% i.a."}},
+      {label:"Petróleo", value:"185.8", bar:"amber", sub:"Índice Petróleo Sep 2026<br>Pico histórico: 186.1 (ago 2026)", badge:{cls:"green",text:"▲ +15.6% i.a."}},
       {label:"Aporte Tributario", value:"ARS 1.205B", small:true, bar:"navy", sub:"Contribución fiscal 2024", badge:{cls:"green",text:"▲ +19% vs 2023"}}
     ],
     tab1: [
-      {label:"Producción Ago 2026", value:"8.583 t", bar:"teal", sub:"Toneladas métricas — Agosto 2026", badge:{cls:"green",text:"▲ +8.8% vs Ago 2025"}},
+      {label:"Producción Sep 2026", value:"9.798 t", bar:"teal", sub:"Toneladas métricas — Septiembre 2026<br>Mejor septiembre de la serie", badge:{cls:"green",text:"▲ +6.5% vs Sep 2025"}},
       {label:"Pico Histórico", value:"12.967 t", bar:"green", sub:"Dic 2025 — récord absoluto", badge:{cls:"green",text:"▲ Máximo histórico"}},
-      {label:"Crecimiento desde Feb 2024", value:"+122%", bar:"navy", sub:"Feb 2024 → Ago 2026 (efecto estacional en ago)", badge:{cls:"green",text:"▲ 2.° productor mundial"}}
+      {label:"Crecimiento desde Feb 2024", value:"+153%", bar:"navy", sub:"Feb 2024 → Sep 2026", badge:{cls:"green",text:"▲ 2.° productor mundial"}}
     ],
     tab2: [
-      {label:"Petróleo Ago 2026", value:"186.1", bar:"amber", sub:"Vaca Muerta — nuevo pico histórico", badge:{cls:"green",text:"▲ +14.4% i.a."}},
-      {label:"Gas Ago 2026", value:"128.5", bar:"blue", sub:"Comportamiento estacional — meseta invernal", badge:{cls:"red",text:"▼ -1.7% i.a."}},
-      {label:"Precio Oro (ref.)", value:"USD 4.065", small:true, bar:"navy", sub:"por onza troy (Jul 2026) — impacto exportaciones", badge:{cls:"green",text:"▲ +22% i.a."}}
+      {label:"Petróleo Sep 2026", value:"185.8", bar:"amber", sub:"Vaca Muerta — al borde del pico histórico (186.1)", badge:{cls:"green",text:"▲ +15.6% i.a."}},
+      {label:"Gas Sep 2026", value:"114.3", bar:"blue", sub:"Fin de la meseta invernal — comportamiento estacional", badge:{cls:"green",text:"▲ +3.1% i.a."}},
+      {label:"Precio Oro (ref.)", value:"USD 4.319", small:true, bar:"navy", sub:"por onza troy (Sep 2026) — impacto exportaciones", badge:{cls:"red",text:"▼ -2.1% m/m"}}
     ],
     tab3: [
-      {label:"Metalíferos Ago 2026", value:"48.7", bar:"purple", sub:"Operando bajo base 2016 = 100", badge:{cls:"red",text:"▼ -17.9% i.a."}},
-      {label:"Plata y Oro Ago 2026", value:"114.8", bar:"navy-mid", sub:"vs pico 171.9 (Dic 2024)", badge:{cls:"red",text:"▼ -25.2% i.a."}}
+      {label:"Metalíferos Sep 2026", value:"46.0", bar:"purple", sub:"Operando bajo base 2016 = 100", badge:{cls:"red",text:"▼ -18.1% i.a."}},
+      {label:"Plata y Oro Sep 2026", value:"108.7", bar:"navy-mid", sub:"vs pico 171.9 (Dic 2024)", badge:{cls:"red",text:"▼ -23.7% i.a."}}
     ]
   },
 
   precios: [
-    {mineral:"Oro", color:"amber", val:"USD 4.065", unit:"por onza troy — Jul 2026", badgeCls:"green", badgeText:"▲ +22% i.a."},
-    {mineral:"Plata", color:"text3", val:"USD 56.8", unit:"por onza troy — Jul 2026", badgeCls:"green", badgeText:"▲ +55% i.a."},
-    {mineral:"Cobre", color:"copper", val:"USD 13.500", unit:"por tonelada — Jul 2026", badgeCls:"green", badgeText:"▲ +38% i.a."},
-    {mineral:"Litio Carbonato", color:"teal", val:"USD 19.625", unit:"por tonelada CIF Asia — Jul 2026", badgeCls:"green", badgeText:"▲ +132% i.a."}
+    {mineral:"Oro", color:"amber", val:"USD 4.319", unit:"por onza troy — Sep 2026", badgeCls:"red", badgeText:"▼ -2,1% m/m"},
+    {mineral:"Plata", color:"text3", val:"USD 64.6", unit:"por onza troy — Sep 2026", badgeCls:"red", badgeText:"▼ -1,2% m/m"},
+    {mineral:"Cobre", color:"copper", val:"USD 14.474", unit:"por tonelada — Sep 2026", badgeCls:"green", badgeText:"▲ +1,0% m/m"},
+    {mineral:"Litio Carbonato", color:"teal", val:"USD 18.080", unit:"por tonelada CIF Asia — Sep 2026", badgeCls:"red", badgeText:"▼ -6,3% m/m"}
   ],
 
   notas: {
-    litio: '<strong>Argentina — 2.° productor mundial de litio.</strong> El índice IPI litio pasó de 177 (feb 2024) a 407 (ago 2026, +12.2% i.a.), con pico histórico de 540 en abr–may 2026. Tras 11 meses consecutivos por encima de las 9.000 toneladas, agosto marcó 8.583 t (+8.8% i.a.), un retroceso estacional que mantiene el nivel más alto para un agosto en la serie. Siete proyectos concentran la producción: Fénix y Olaroz (Rio Tinto), Cauchari (Lithium Argentina/Ganfeng), Centenario-Ratones (Eramet), Sal de Oro (Posco), Mariana (Ganfeng) y 3Q (Zijin), consolidando al país en el "Triángulo del Litio" junto a Chile y Bolivia.',
-    petroleo: '<strong>Petróleo en zona de máximos históricos</strong> impulsado por el desarrollo sostenido de <strong>Vaca Muerta</strong>: nuevo pico de 186.1 en agosto 2026 (+14.4% i.a.). El índice supera en un <strong>86%</strong> la base 2016. Gas con comportamiento estacional marcado: picos en invierno (may–ago), oscilando entre 98 y 133 puntos. La integración energética, los gasoductos de exportación y el proyecto Argentina LNG son factores clave para el crecimiento sostenido del sector.',
-    metaliferos: 'El sector metalífero general opera por <strong>debajo de la base 2016</strong> (48.7 en ago 2026, -17.9% i.a.), reflejando la madurez de yacimientos existentes. Plata y Oro retrocedió a 114.8 en agosto (-25.2% i.a.) tras los picos de may–jun 2026 (155.4), en un contexto de precios internacionales elevados del oro (USD 4.065/oz) y la plata (USD 56,8/oz en julio). Existe potencial de crecimiento significativo ante nuevos proyectos habilitados bajo el <strong>Régimen de Incentivo a las Grandes Inversiones (RIGI)</strong>, incluyendo Josemaría, Filo del Sol, Los Azules y MARA.'
+    litio: '<strong>Argentina — 2.° productor mundial de litio.</strong> El índice IPI litio pasó de 177 (feb 2024) a 473 (sep 2026, +15.7% i.a.), con pico histórico de 540 en abr–may 2026. Septiembre marcó 9.798 toneladas (+6.5% i.a.), el mejor septiembre de la serie, recuperando el nivel tras el retroceso estacional de agosto (8.583 t). Ocho proyectos concentran la producción: Fénix, Olaroz y Rincón (Rio Tinto), Cauchari (Lithium Argentina/Ganfeng), Centenario-Ratones (Eramet), Sal de Oro (Posco), Mariana (Ganfeng) y 3Q (Zijin), consolidando al país en el "Triángulo del Litio" junto a Chile y Bolivia.',
+    petroleo: '<strong>Petróleo en zona de máximos históricos</strong> impulsado por el desarrollo sostenido de <strong>Vaca Muerta</strong>: 185.8 en septiembre 2026 (+15.6% i.a.), apenas debajo del pico de 186.1 de agosto. El índice supera en un <strong>86%</strong> la base 2016. Gas con comportamiento estacional marcado: cerró la meseta invernal en 114.3 (+3.1% i.a.), con picos de mayo a agosto. La integración energética, los gasoductos de exportación y el proyecto Argentina LNG son factores clave para el crecimiento sostenido del sector.',
+    metaliferos: 'El sector metalífero general opera por <strong>debajo de la base 2016</strong> (46.0 en sep 2026, -18.1% i.a.), reflejando la madurez de yacimientos existentes. Plata y Oro retrocedió a 108.7 en septiembre (-23.7% i.a.) tras los picos de may–jun 2026 (155.4), aun con precios internacionales elevados del oro (USD 4.319/oz) y la plata (USD 64,6/oz en septiembre). El potencial de crecimiento se concentra en los proyectos del <strong>RIGI</strong>: a la lista se sumó <strong>MARA</strong> (Glencore, USD 4.000M, 200.000 t/año de cobre), junto a Josemaría, Filo del Sol, Los Azules y Taca Taca.'
   },
 
   ticker: [
-    "IPI MINERO AGOSTO 2026: 149.6 (+8,4% I.A.) — NUEVO MÁXIMO HISTÓRICO",
-    "PETRÓLEO: NUEVO PICO HISTÓRICO — 186.1 EN AGOSTO (+14,4% I.A.)",
-    "LITHIUM ARGENTINA Y GANFENG: SOCIEDAD POR HASTA 150.000 T/AÑO LCE EN SALTA",
-    "LITIO: 8.583 T EN AGOSTO (+8,8% I.A.)",
-    "VICUÑA ANTICIPA USD 250M PARA INFRAESTRUCTURA EN SAN JUAN",
-    "RIGI AMPLIADO A INFRAESTRUCTURA FERROVIARIA — DECRETO 748/2026",
-    "GLENCORE ADELANTA EL REINICIO DE ALUMBRERA AL 2S 2027",
-    "LITIO CIF ASIA: USD 19.625/T EN JULIO (+132% I.A.)"
+    "IPI MINERO SEPTIEMBRE 2026: 146.2 (+7,1% I.A.)",
+    "GLENCORE: MARA APROBADO EN EL RIGI — INVERSIÓN DE USD 4.000M EN CATAMARCA",
+    "EXPORTACIONES MINERAS 9M 2026: USD 6.723M — RÉCORD HISTÓRICO (+59% I.A.)",
+    "LITIO: 9.798 T EN SEPTIEMBRE (+6,5% I.A.) — MEJOR SEPTIEMBRE DE LA SERIE",
+    "POSCO INAUGURÓ LA PLANTA II DE SAL DE ORO — MÁS DE USD 2.000M ACUMULADOS",
+    "EE.UU. Y ARGENTINA LANZAN EL ANDES-ATLANTIC CORRIDOR: HASTA USD 7.000M DEL EXIM",
+    "PETRÓLEO: 185.8 EN SEPTIEMBRE (+15,6% I.A.) — AL BORDE DEL PICO HISTÓRICO",
+    "LITIO CIF ASIA: USD 18.080/T EN SEPTIEMBRE"
   ],
 
   novedades: {
-    rango: "JUNIO — AGOSTO 2026",
+    rango: "AGOSTO — OCTUBRE 2026",
     destacada: {
-      d:"24", m:"AGO 2026", cats:[{label:"DESTACADA",var:"gold"},{label:"LITIO",var:"teal"}],
-      titulo:"Lithium Argentina y Ganfeng consolidan una plataforma de 150.000 t/año en Salta",
-      cuerpo:"Ambas compañías firmaron los acuerdos definitivos para crear la sociedad que unifica Pozuelos-Pastos Grandes, Pastos Grandes y Sal de la Puna como una única plataforma de producción, con capacidad prevista de hasta 150.000 t/año de LCE en tres etapas. Ganfeng tendrá el 67% y será el operador; Lithium Argentina retiene el 33% y recibe además USD 180M vía un bono convertible. La inversión acumulada en los activos ya supera los USD 1.800M — la mayor consolidación del litio salteño hasta la fecha.",
-      url:"https://www.mineriaydesarrollo.com/noticias/2026/08/24/26119-lithium-argentina-y-ganfeng-formalizan-la-sociedad-para-desarrollar-ppg-en-salta-con-una-inversion-de-us180-millones"
+      d:"02", m:"OCT 2026", cats:[{label:"DESTACADA",var:"gold"},{label:"COBRE",var:"copper"}],
+      titulo:"Glencore obtuvo la aprobación del RIGI para MARA: USD 4.000 millones en Catamarca",
+      cuerpo:"MARA (Minera Agua Rica-Alumbrera) se convirtió en el decimotercer proyecto minero aprobado bajo el RIGI y el sexto en Catamarca. El plan integra el yacimiento Agua Rica con la infraestructura existente de Alumbrera, con reservas por 5,4 Mt de cobre y 7,4 Moz de oro, y producción proyectada de más de 200.000 t/año de cobre durante los primeros diez años, a lo largo de 27 años de vida útil. Glencore prevé la decisión final de inversión en el 2S 2027 y adelantó el reinicio de Alumbrera para ese mismo semestre; las tareas de preparación ya emplean ~2.000 personas.",
+      url:"https://www.mineriaydesarrollo.com/noticias/2026/10/02/26943-mara-obtuvo-la-aprobacion-del-rigi-con-una-inversion-de-us4000-millones-en-catamarca"
     },
     meses: [
+      { titulo:"Octubre 2026", items:[
+        {d:"06",m:"OCT 26",cat:"Litio",catvar:"teal",titulo:"POSCO inauguró la Planta II de Sal de Oro",cuerpo:"La surcoreana puso en marcha la segunda planta de su proyecto en el Salar del Hombre Muerto (Salta-Catamarca), consolidando una inversión acumulada superior a USD 2.000M. El complejo apunta a ~48.000 t/año entre hidróxido y carbonato de litio, integrando extracción, procesamiento y exportación.",url:"https://saltamining.com/contenido/9282/posco-consolida-su-apuesta-por-el-litio-argentino-con-la-inauguracion-de-la-plan"},
+        {d:"01",m:"OCT 26",cat:"Litio",catvar:"teal",titulo:"Eramet proyecta USD 350M para ampliar Centenario-Ratones",cuerpo:"La expansión llevaría la capacidad de 24.000 a 35.000 t/año de LCE (+46%) aprovechando la infraestructura existente, con solicitud de ingreso al RIGI y decisión final de inversión prevista para fines de 2027. La planta actual alcanzó el 90% de su capacidad nominal en junio.",url:"https://www.mineriaydesarrollo.com/noticias/2026/10/01/26916-salta-eramet-proyecta-invertir-us350-millones-para-ampliar-su-produccion-de-litio-en-centenario-ratones"},
+        {d:"16",m:"OCT 26",cat:"Cobre",catvar:"copper",titulo:"Vicuña trasladó los primeros camiones mineros de gran porte",cuerpo:"El proyecto de BHP y Lundin en San Juan inició la llegada de una flota de 36 equipos principales, incluidos 12 camiones Komatsu HD1500 de 142 toneladas, con entregas hasta abril de 2027, para los trabajos tempranos de preparación de infraestructura.",url:"https://www.mineriaydesarrollo.com/noticias/2026/10/16/27212-vicuna-incorpora-los-primeros-camiones-mineros-de-gran-porte-para-trabajos-tempranos-en-san-juan"},
+        {d:"13",m:"OCT 26",cat:"Infra y Energía",catvar:"amber",titulo:"BYD evalúa fabricar baterías de litio en Argentina",cuerpo:"La automotriz china analiza instalar una planta de baterías y sistemas de almacenamiento para aprovechar los recursos locales y avanzar en la industrialización de la cadena del litio. La iniciativa, conversada entre el canciller Quirno y la vicepresidenta Stella Li, está en etapa preliminar, sin inversión ni localización confirmadas.",url:"https://saltamining.com/contenido/9348/byd-evalua-fabricar-baterias-de-litio-en-argentina-y-avanzar-en-la-industrializa"},
+        {d:"21",m:"OCT 26",cat:"Normativa",catvar:"blue",titulo:"Resolución 293/2026: se amplía la contratación eléctrica directa",cuerpo:"La Secretaría de Energía aceleró la apertura del Mercado a Término: liberación progresiva de la generación existente para contratos directos (20% desde marzo 2027 hasta eliminar límites en enero 2029) e ingreso mensual de grandes usuarios al MEM. Para las mineras habilita PPAs de largo plazo con mayor flexibilidad.",url:"https://www.mineriaydesarrollo.com/noticias/2026/10/21/27325-energia-nacion-amplia-las-posibilidades-de-contratacion-directa-y-abre-nuevas-opciones-para-la-mineria"},
+        {d:"19",m:"OCT 26",cat:"Normativa",catvar:"blue",titulo:"El Senado debate un marco nacional de cierre de minas",cuerpo:"Tres proyectos de ley buscan establecer planes de cierre desde las primeras etapas, garantías financieras y control postcierre, tomando como referencia las legislaciones de Chile, Perú y Canadá. Argentina hoy carece de un régimen nacional integral de garantías.",url:"https://www.mineriaydesarrollo.com/noticias/2026/10/19/27242-el-senado-debatira-una-ley-que-establezca-reglas-para-el-cierre-de-minas-y-el-cuidado-del-ambiente"},
+        {d:"22",m:"OCT 26",cat:"Infra y Energía",catvar:"amber",titulo:"El BID aprobó USD 200M en garantías para la red eléctrica",cuerpo:"La garantía a 25 años respaldará las obras AMBA I y el corredor Puerto Madryn–Choele Choel–Bahía Blanca del SADI, movilizando financiamiento privado. Infraestructura clave para los nuevos proyectos de cobre y litio, que requieren abastecimiento eléctrico estable.",url:"https://www.mineriaydesarrollo.com/noticias/2026/10/22/27358-el-bid-aprobo-us-200-millones-en-garantias-para-mejorar-el-sistema-electrico-en-argentina"},
+        {d:"05",m:"OCT 26",cat:"Oro y Plata",catvar:"gold",titulo:"El Quevar amplía su horizonte en Salta",cuerpo:"Argenta Silver reportó perforaciones que extienden 20-25% la mineralización de plata en Yaxtché (hasta 2.780 g/t Ag) y confirman un sistema de oro y cobre en el objetivo Carmen. Con más de 27.500 metros perforados, la actualización de recursos llegaría en el 1T 2027.",url:"https://www.mineriaydesarrollo.com/noticias/2026/10/05/26976-el-quevar-amplia-su-horizonte-en-salta-nuevo-hallazgo-de-plata-y-la-presencia-de-un-sistema-de-oro-y-cobre"},
+        {d:"02",m:"OCT 26",cat:"Internacional",catvar:"purple",titulo:"China condiciona la fusión Anglo American–Teck",cuerpo:"El regulador SAMR exige compromisos de suministro de concentrado de cobre a sus fundiciones para aprobar la operación de USD 54.000M. La futura Anglo Teck concentraría ~5% de la oferta mundial de cobre; las compañías esperan cerrar en marzo de 2027.",url:"https://www.mineriaydesarrollo.com/noticias/2026/10/02/26955-china-exige-compromisos-de-suministro-de-cobre-para-aprobar-la-fusion-entre-anglo-american-y-teck"}
+      ]},
+      { titulo:"Septiembre 2026", items:[
+        {d:"23",m:"SEP 26",cat:"Internacional",catvar:"purple",titulo:"EE.UU. y Argentina lanzaron el Andes-Atlantic Corridor",cuerpo:"El EXIM Bank estadounidense prevé financiar hasta USD 7.000M en proyectos argentinos de minerales críticos, energía e infraestructura durante los próximos dos años, en línea con el interés de Washington en asegurar cadenas de suministro de litio, cobre y tierras raras.",url:"https://www.mining.com/us-eyes-up-to-7-billion-for-argentina-mining-energy/"},
+        {d:"25",m:"SEP 26",cat:"Normativa",catvar:"blue",titulo:"XDEM: nueva generación eléctrica obligatoria para grandes proyectos",cuerpo:"La Resolución 264/2026 creó el Régimen de Demandas Extratendenciales: las nuevas demandas de gran escala (≈80 MW o más) deberán cubrir al menos el 80% de su consumo con generación nueva y el 100% de su demanda máxima con nueva potencia firme, sumando una variable de cronograma e inversión a los proyectos mineros.",url:"https://www.mineriaydesarrollo.com/noticias/2026/09/25/26779-nacion-exige-nueva-generacion-electrica-para-abastecer-a-los-grandes-proyectos-mineros"},
+        {d:"09",m:"SEP 26",cat:"Litio",catvar:"teal",titulo:"BID Invest financia con hasta USD 700M la expansión de Sal de Oro",cuerpo:"La facilidad para POSCO Argentina combina USD 250M directos y USD 450M movilizados de otras instituciones, destinados a desarrollar y escalar el complejo del Salar del Hombre Muerto (~48.000 t/año entre hidróxido y carbonato), tras la incorporación de Sal de Oro II al RIGI.",url:"https://www.panorama-minero.com/es/news/el-bid-respalda-con-us-700-millones-la-expansion-de-posco-en-salta"},
+        {d:"16",m:"SEP 26",cat:"Litio",catvar:"teal",titulo:"Ganfeng invirtió USD 180M en Lithium Argentina para acelerar PPG",cuerpo:"El desembolso vía pagaré convertible refuerza las finanzas de LAR y el desarrollo de Pozuelos-Pastos Grandes en Salta: primera etapa de USD 1.100M para 50.000 t/año de LCE, con inversión acumulada potencial de USD 3.300M y 150.000 t/año. La alianza proyecta 235.000 t/año de LCE junto a Cauchari-Olaroz.",url:"https://saltamining.com/contenido/9105/ganfeng-invirtio-us-180-millones-para-acelerar-el-proyecto-de-litio-pozuelos-pas"},
+        {d:"22",m:"SEP 26",cat:"Litio",catvar:"teal",titulo:"Ganfeng habilitó la primera Aduana en Planta del litio salteño",cuerpo:"Litio Minera Argentina podrá gestionar los controles de exportación directamente desde su planta de cloruro de litio de General Güemes, vinculada al Proyecto Mariana, consolidando el complejo como punto de procesamiento y despacho del litio de la provincia.",url:"https://www.mineriaydesarrollo.com/noticias/2026/09/22/26695-ganfeng-lithium-habilito-una-aduana-en-planta-para-exportar-litio-directamente-desde-salta"},
+        {d:"08",m:"SEP 26",cat:"Cobre",catvar:"copper",titulo:"MARA presentó el Informe de Impacto Ambiental de explotación",cuerpo:"El proyecto de Glencore en Catamarca prevé USD 4.500M de inversión y más de 2.000 empleos en construcción. La dotación ya creció 66% en ocho meses hasta 1.844 trabajadores, 80,5% catamarqueños.",url:"https://www.mineriaydesarrollo.com/noticias/2026/09/08/26411-mara-presento-su-informe-de-impacto-ambiental-y-proyecta-mas-de-2000-empleos-durante-la-construccion-en-catamarca"},
+        {d:"11",m:"SEP 26",cat:"Infra y Energía",catvar:"amber",titulo:"Vicuña adjudicó los primeros 63,6 km del Corredor Norte",cuerpo:"La UTE de Contreras, BBC y la sanjuanina Construmin construirá el primer tramo del futuro acceso de ~220 km al proyecto desde San Juan, entre Angualasto y Junta La Palca, con movimientos de suelo, voladuras y obras de drenaje.",url:"https://www.mineriaydesarrollo.com/noticias/2026/09/11/26512-una-empresa-de-san-juan-estara-en-la-ute-que-construira-el-corredor-norte-hacia-vicuna"},
+        {d:"24",m:"SEP 26",cat:"Infra y Energía",catvar:"amber",titulo:"San Juan colocó un bono internacional por USD 600M",cuerpo:"La provincia volvió al mercado de deuda con una emisión bajo ley Nueva York (cupón 9,55%) que recibió ofertas por USD 1.037M. Los fondos financiarán infraestructura en una provincia donde la minería explica más del 90% de las exportaciones y avanzan Vicuña y Los Azules.",url:"https://www.mineriaydesarrollo.com/noticias/2026/09/24/26773-san-juan-coloco-su-bono-en-el-mercado-internacional-y-recibio-ofertas-por-mas-us1000-millones"},
+        {d:"09",m:"SEP 26",cat:"Normativa",catvar:"blue",titulo:"Tierras raras: dos dictámenes en Diputados",cuerpo:"La Comisión de Minería avanzó con la incorporación de los 17 elementos al Código de Minería como sustancias de primera categoría. El dictamen de mayoría (19 firmas) propone además vincularlas al RIGI; el de minoría las declara de interés estratégico sin asociarlas al régimen.",url:"https://www.mineriaydesarrollo.com/noticias/2026/09/09/26435-tierras-raras-la-comision-de-mineria-avanza-con-su-incorporacion-al-codigo-y-el-rigi-divide-los-despachos"},
+        {d:"02",m:"SEP 26",cat:"Internacional",catvar:"purple",titulo:"CATL perdió la aprobación ambiental de Jianxiawo",cuerpo:"La mayor mina de litio de China por capacidad (~150.000 t/año LCE) volvió a care and maintenance. Benchmark redujo su producción estimada 2026 de 62.500 a 32.000 t LCE, un soporte para los precios internacionales del litio.",url:"https://www.mining.com/chinas-biggest-lithium-mine-loses-licence/"}
+      ]},
       { titulo:"Agosto 2026", items:[
+        {d:"24",m:"AGO 26",cat:"Litio",catvar:"teal",titulo:"Lithium Argentina y Ganfeng consolidan una plataforma de 150.000 t/año en Salta",cuerpo:"Firmaron los acuerdos definitivos para unificar Pozuelos-Pastos Grandes, Pastos Grandes y Sal de la Puna como una única plataforma con capacidad prevista de hasta 150.000 t/año de LCE. Ganfeng tendrá el 67% y será el operador; LAR retiene el 33% y recibe USD 180M vía bono convertible.",url:"https://www.mineriaydesarrollo.com/noticias/2026/08/24/26119-lithium-argentina-y-ganfeng-formalizan-la-sociedad-para-desarrollar-ppg-en-salta-con-una-inversion-de-us180-millones"},
         {d:"20",m:"AGO 26",cat:"Infra y Energía",catvar:"amber",titulo:"Belgrano Cargas: licitación por 50 años",cuerpo:"El Gobierno lanzó la concesión de las líneas Belgrano, San Martín y Urquiza — 7.594 km en 16 provincias — bajo esquema open access, con inversión privada estimada en USD 1.000M y acceso al RIGI. Las ofertas vencen el 11 de noviembre. Infraestructura clave para la logística minera del NOA.",url:"https://www.mineriaydesarrollo.com/noticias/2026/08/20/26035-expectativa-minera-el-gobierno-argentino-licitara-por-50-anos-la-linea-del-belgrano-cargas"},
         {d:"18",m:"AGO 26",cat:"Normativa",catvar:"blue",titulo:"El RIGI se amplía a infraestructura ferroviaria",cuerpo:"El Decreto 748/2026 incorpora al régimen la renovación, duplicación y electrificación de vías, rehabilitación de ramales y nodos logísticos, excluyendo el simple mantenimiento. Complementa la privatización del Belgrano Cargas.",url:"https://www.mineriaydesarrollo.com/noticias/2026/08/18/25993-el-gobierno-argentino-amplio-el-rigi-para-incluir-obras-de-renovacion-de-infraestructura-ferroviaria"},
         {d:"05",m:"AGO 26",cat:"Cobre",catvar:"copper",titulo:"Vicuña anticipa USD 250M a San Juan",cuerpo:"BHP y Lundin firmaron con la Provincia un acuerdo de largo plazo: aporte anticipado de USD 250M para infraestructura antes de fin de 2026, regalías estabilizadas en 3% durante toda la vida útil y una contribución adicional del 1,5% de ventas brutas desde el sexto año.",url:"https://www.mineriaydesarrollo.com/noticias/2026/08/05/25792-vicuna-anticipara-us250-millones-para-infraestructura-en-san-juan-antes-de-iniciar-la-produccion"},
@@ -94,27 +118,6 @@ window.MACH_DATA = {
         {d:"14",m:"AGO 26",cat:"Normativa",catvar:"blue",titulo:"Tierras raras: avanza su incorporación al Código de Minería",cuerpo:"El proyecto 1521-D-2025 propone incluir los 17 elementos de tierras raras como minerales de primera categoría, con respaldo del COFEMIN y la Secretaría de Minería. SEGEMAR identifica 190.395 t de recursos, principalmente en Salta, Jujuy y San Luis.",url:"https://www.mineriaydesarrollo.com/noticias/2026/08/14/25945-el-proyecto-para-incorporar-tierras-raras-al-codigo-minero-suma-respaldo-en-el-congreso-argentino"},
         {d:"20",m:"AGO 26",cat:"Oro y Plata",catvar:"gold",titulo:"Río Negro suspendió Calcatreu",cuerpo:"La Provincia paralizó el proyecto de oro y plata de Patagonia Gold por incumplimientos del esquema 80/20 de contratación de mano de obra local. La suspensión rige hasta que la empresa regularice los compromisos laborales y de capacitación.",url:"https://www.mineriaydesarrollo.com/noticias/2026/08/20/26059-rio-negro-suspendio-las-actividades-en-calcatreu-por-incumplimientos-en-la-contratacion-de-mano-de-obra-local"},
         {d:"14",m:"AGO 26",cat:"Internacional",catvar:"purple",titulo:"CATL: la parálisis de Jianxiawo tensiona la oferta global",cuerpo:"La mina de litio en Jiangxi (≈4% del suministro mundial) sigue detenida a la espera de la aprobación ambiental. Benchmark estima en riesgo unas 60.000 t de LCE: podría borrar el superávit previsto para 2026 y llevar el mercado a déficit.",url:""}
-      ]},
-      { titulo:"Julio 2026", items:[
-        {d:"14",m:"JUL 26",cat:"Litio",catvar:"teal",titulo:"Tres Quebradas (3Q) ingresó al RIGI",cuerpo:"El Gobierno nacional aprobó el ingreso al RIGI del proyecto de litio 3Q, operado por Zijin Mining a través de LIEX en Fiambalá, Catamarca. Se suma a Cauchari-Olaroz, Sal de Oro y PSJ Cobre Mendocino, consolidando al régimen como el canal de inversión dominante del litio argentino.",url:""},
-        {d:"15",m:"JUL 26",cat:"Cobre",catvar:"copper",titulo:"First Quantum evalúa vender participación en Taca Taca",cuerpo:"La compañía analiza vender una participación minoritaria del proyecto de cobre en Salta para financiar su desarrollo. En paralelo, la IFC inició la evaluación ambiental y social del proyecto.",url:""},
-        {d:"16",m:"JUL 26",cat:"Cobre",catvar:"copper",titulo:"NGEx confirma alta ley en Lunahuasi",cuerpo:"Nuevos resultados de perforación en San Juan ratifican altas concentraciones de cobre, oro y plata en el sistema de pórfido del Distrito Vicuña.",url:""},
-        {d:"13",m:"JUL 26",cat:"Cobre",catvar:"copper",titulo:"Rio Tinto invierte USD 15M en Filo Sur",cuerpo:"Rio Tinto financiará la exploración de Mogotes Metals en el Distrito Vicuña (San Juan), donde se reportó una nueva intersección de alta ley de Cu-Au-Ag-Mo.",url:""},
-        {d:"08",m:"JUL 26",cat:"Cobre",catvar:"copper",titulo:"Glencore completó la campaña en El Pachón",cuerpo:"Finalizó la exploración 2025-2026 en Calingasta (San Juan) con más de 21.000 metros perforados.",url:""},
-        {d:"01",m:"JUL 26",cat:"Oro y Plata",catvar:"gold",titulo:"AISA: nuevo RIGI por USD 1.500M para Gualcamayo",cuerpo:"AISA Group presentará un segundo proyecto bajo el RIGI para expandir la mina de oro en San Juan mediante el Programa Carbonatos Profundos.",url:""},
-        {d:"14",m:"JUL 26",cat:"Normativa",catvar:"blue",titulo:"Se oficializó el RIMI",cuerpo:"La Secretaría de Energía reglamentó el Régimen de Incentivo para Medianas Inversiones: amortización acelerada y devolución anticipada de IVA sin montos mínimos, orientado a MiPyMEs energéticas.",url:"https://www.mineriaydesarrollo.com/noticias/2026/07/14/25372-sin-montos-minimos-de-inversion-y-con-beneficios-para-el-sector-energetico-oficializaron-el-rimi-en-argentina"},
-        {d:"02",m:"JUL 26",cat:"Normativa",catvar:"blue",titulo:"San Juan aprobó la Ley de Desarrollo Local Minero",cuerpo:"Diputados la aprobó 32-2: incentivos fiscales para empresas con 80% de mano de obra local y 60% de proveedores locales. La reglamentación definirá su alcance efectivo.",url:""},
-        {d:"08",m:"JUL 26",cat:"Internacional",catvar:"purple",titulo:"Chile: exportaciones de litio récord desde 2023",cuerpo:"USD 3.200 millones exportados en el primer semestre de 2026, impulsados por la recuperación del precio internacional.",url:""},
-        {d:"13",m:"JUL 26",cat:"Internacional",catvar:"purple",titulo:"Las top 50 mineras perdieron USD 228.000M bursátiles",cuerpo:"El valor de mercado de las 50 mayores compañías del mundo cayó durante el segundo trimestre de 2026. Teck y Anglo American avanzan hacia la fusión Anglo Teck.",url:""}
-      ]},
-      { titulo:"Junio 2026", items:[
-        {d:"06",m:"JUN 26",cat:"Normativa",catvar:"blue",titulo:"RIGI: tres aprobaciones por más de USD 3.000M",cuerpo:"Expansión de Cauchari-Olaroz (Exar, USD 1.241M, hasta 85.000 t/año LCE), segunda etapa de Sal de Oro (POSCO, USD 547M, 23.000 t/año) y gasoducto San Matías para GNL (Southern Energy, USD 1.300M).",url:"https://www.lanacion.com.ar/economia/el-gobierno-aprobo-tres-proyectos-bajo-el-rigi-inversiones-por-us3000-millones-para-litio-y-gnl-nid06062026/"},
-        {d:"11",m:"JUN 26",cat:"Normativa",catvar:"blue",titulo:"Plataforma web oficial del RIGI",cuerpo:"El Ministerio de Economía centralizó la información del régimen: 41 iniciativas entre aprobadas y en evaluación, más de USD 140.000M de inversión potencial y ~197.000 empleos proyectados.",url:"https://www.mineriaydesarrollo.com/noticias/2026/06/11/24835-el-ministerio-de-economia-de-argentina-lanzo-una-web-oficial-con-la-informacion-de-los-proyectos-del-rigi"},
-        {d:"12",m:"JUN 26",cat:"Infra y Energía",catvar:"amber",titulo:"Grupo México y Wabtec por el Belgrano Cargas",cuerpo:"Alianza para participar de la privatización de Belgrano Cargas y Logística: modernizar la infraestructura ferroviaria clave para la logística minera, agroindustrial y energética.",url:""},
-        {d:"16",m:"JUN 26",cat:"Litio",catvar:"teal",titulo:"Mendoza avanza con Don Luis y Otro",cuerpo:"El proyecto de exploración de litio entre San Rafael y Malargüe (234.000 ha) obtuvo media sanción en el Senado y la ratificación de su Declaración de Impacto Ambiental.",url:""},
-        {d:"26",m:"JUN 26",cat:"Litio",catvar:"teal",titulo:"Udine explora litio en La Rioja",cuerpo:"Campaña de perforación exploratoria en el proyecto Arauco, en el Salar de Pipanaco, para evaluar su potencial.",url:""},
-        {d:"17",m:"JUN 26",cat:"Cobre",catvar:"copper",titulo:"Vicuña: bypass de Guandacol con empresa riojana",cuerpo:"BHP y Lundin Mining confirmaron la obra vial de ~4 km que desvía el tránsito pesado del casco urbano, parte de los compromisos con el Gobierno de La Rioja.",url:""},
-        {d:"26",m:"JUN 26",cat:"Internacional",catvar:"purple",titulo:"Codelco ajustó cifras de producción 2025",cuerpo:"La estatal chilena corrigió los datos de Chuquicamata y Ministro Hales tras detectar irregularidades en la clasificación de mineral.",url:""}
       ]}
     ]
   }
