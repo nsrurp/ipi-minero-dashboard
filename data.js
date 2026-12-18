@@ -1,30 +1,30 @@
 /* ============================================================
    MACH — IPI Minero Argentina · DATOS
    Este archivo es el ÚNICO que se actualiza mensualmente.
-   Generado: 2026-11-18 · Último dato INDEC: Septiembre 2026 · Novedades: Agosto–Octubre 2026
+   Generado: 2026-12-18 · Último dato INDEC: Octubre 2026 · Novedades: Agosto–Octubre 2026
 ============================================================ */
 window.MACH_DATA = {
-  ultimoDato: "Septiembre 2026",
-  anualNota: "*2026: promedio ene–sep",
+  ultimoDato: "Octubre 2026",
+  anualNota: "*2026: promedio ene–oct",
 
-  months: ["Feb 2024","Mar 2024","Abr 2024","May 2024","Jun 2024","Jul 2024","Ago 2024","Sep 2024","Oct 2024","Nov 2024","Dic 2024","Ene 2025","Feb 2025","Mar 2025","Abr 2025","May 2025","Jun 2025","Jul 2025","Ago 2025","Sep 2025","Oct 2025","Nov 2025","Dic 2025","Ene 2026","Feb 2026","Mar 2026","Abr 2026","May 2026","Jun 2026","Jul 2026","Ago 2026","Sep 2026"],
-  ipiGeneral: [123.4,129.8,128.7,134.1,125.1,130.6,132.7,133.7,135.4,130.9,135.3,133.0,125.0,132.6,130.3,134.4,133.6,140.8,138.0,136.4,141.1,133.8,142.1,140.7,129.5,147.0,142.9,147.1,149.0,146.4,149.6,146.2],
-  ipiVar: [13.8,5.4,10.1,8.8,3.4,4.8,2.2,4.7,4.7,4.1,0.3,2.9,1.4,2.2,1.3,0.2,6.8,7.8,4.0,2.0,4.2,2.2,5.1,5.7,3.6,10.9,9.7,9.4,11.5,4.0,8.4,7.1],
-  petroleo: [124.9,134.9,131.1,136.1,127.3,134.6,141.6,141.3,146.4,144.8,150.9,148.8,134.1,149.0,143.0,148.9,149.3,160.3,162.7,160.7,169.5,163.5,173.1,174.2,155.5,173.2,170.5,178.1,174.2,181.2,186.1,185.8],
-  gas: [103.7,111.3,109.0,124.2,118.1,125.6,126.5,117.8,110.1,101.8,102.9,114.5,108.1,110.6,109.4,122.1,127.5,132.9,130.7,110.9,102.5,97.8,108.9,108.9,104.7,117.3,112.5,129.4,127.8,131.0,128.5,114.3],
-  metaliferos: [49.8,60.2,58.0,58.1,60.9,55.1,57.5,64.0,72.3,71.7,75.0,57.0,45.5,57.4,50.6,58.1,57.0,60.0,59.4,56.1,61.1,60.5,53.7,52.4,45.6,62.5,57.2,60.0,58.5,53.3,48.7,46.0],
-  plataOro: [118.9,137.3,134.9,140.8,151.4,129.7,138.2,156.9,162.0,168.0,171.9,147.4,116.1,134.6,107.8,147.2,141.4,147.5,153.5,142.5,141.6,136.9,119.2,127.1,116.5,147.7,125.9,155.4,154.7,135.4,114.8,108.7],
-  litioIdx: [177.5,219.0,213.3,218.8,279.7,228.2,243.3,275.9,321.8,356.3,382.9,320.2,320.0,315.3,301.4,343.0,323.4,367.4,363.2,409.0,464.1,470.2,520.8,481.1,402.5,536.7,539.6,539.7,522.3,407.0,407.3,473.3],
-  litioTons: [3869,4806,3803,3983,6069,4991,5722,6396,6862,6759,7502,7793,7467,7371,7148,7965,7536,8137,7892,9202,10709,11244,12967,11876,9270,11508,11466,11562,11987,9432,8583,9798],
+  months: ["Feb 2024","Mar 2024","Abr 2024","May 2024","Jun 2024","Jul 2024","Ago 2024","Sep 2024","Oct 2024","Nov 2024","Dic 2024","Ene 2025","Feb 2025","Mar 2025","Abr 2025","May 2025","Jun 2025","Jul 2025","Ago 2025","Sep 2025","Oct 2025","Nov 2025","Dic 2025","Ene 2026","Feb 2026","Mar 2026","Abr 2026","May 2026","Jun 2026","Jul 2026","Ago 2026","Sep 2026","Oct 2026"],
+  ipiGeneral: [123.4,129.8,128.7,134.1,125.1,130.6,132.7,133.7,135.4,130.9,135.3,133.0,125.0,132.6,130.3,134.4,133.6,140.8,138.0,136.4,141.1,133.8,142.1,140.7,129.5,147.0,142.9,147.1,149.0,146.0,149.4,145.9,153.5],
+  ipiVar: [13.8,5.4,10.1,8.8,3.4,4.8,2.2,4.7,4.7,4.1,0.3,2.9,1.4,2.2,1.3,0.2,6.8,7.8,4.0,2.0,4.2,2.2,5.1,5.7,3.6,10.9,9.7,9.4,11.5,3.7,8.2,6.9,8.8],
+  petroleo: [124.9,134.9,131.1,136.1,127.3,134.6,141.6,141.3,146.4,144.8,150.9,148.8,134.1,149.0,143.0,148.9,149.3,160.3,162.7,160.7,169.5,163.5,173.1,174.2,155.5,173.2,170.5,178.1,174.2,181.1,186.0,185.7,192.8],
+  gas: [103.7,111.3,109.0,124.2,118.1,125.6,126.5,117.8,110.1,101.8,102.9,114.5,108.1,110.6,109.4,122.1,127.5,132.9,130.7,110.9,102.5,97.8,108.9,108.9,104.7,117.3,112.5,129.4,127.8,131.0,128.6,114.3,112.3],
+  metaliferos: [49.8,60.2,58.0,58.1,60.9,55.1,57.5,64.0,72.3,71.7,75.0,57.0,45.5,57.4,50.6,58.1,57.0,60.0,59.4,56.1,61.1,60.5,53.7,52.4,45.6,62.5,57.2,60.0,58.5,53.3,48.7,46.0,55.0],
+  plataOro: [118.9,137.3,134.9,140.8,151.4,129.7,138.2,156.9,162.0,168.0,171.9,147.4,116.1,134.6,107.8,147.2,141.4,147.5,153.5,142.5,141.6,136.9,119.2,127.1,116.5,147.7,125.9,155.4,154.7,135.4,114.8,108.7,118.4],
+  litioIdx: [177.5,219.0,213.3,218.8,279.7,228.2,243.3,275.9,321.8,356.3,382.9,320.2,320.0,315.3,301.4,343.0,323.4,367.4,363.2,409.0,464.1,470.2,520.8,481.1,402.5,536.7,539.6,539.7,522.3,407.0,407.3,473.3,602.5],
+  litioTons: [3869,4806,3803,3983,6069,4991,5722,6396,6862,6759,7502,7793,7467,7371,7148,7965,7536,8137,7892,9202,10709,11244,12967,11876,9270,11508,11466,11562,11987,9432,8583,9798,12058],
 
   anualYears: [2017,2018,2019,2020,2021,2022,2023,2024,2025,"2026*"],
-  anualVals: [100.0,104.4,107.3,87.9,99.2,112.1,123.5,130.7,135.1,144.3],
+  anualVals: [100.0,104.4,107.3,87.9,99.2,112.1,123.5,130.7,135.1,145.1],
 
-  subsectores: { label: "Índice Sep 2026", data: [185.8,114.3,108.7,46.0,473.3] },
+  subsectores: { label: "Índice Oct 2026", data: [192.8,112.3,118.4,55.0,602.5] },
 
   kpis: {
     tab0a: [
-      {label:"IPI General", value:"146.2", bar:"navy", sub:"IPI General — Sep 2026<br>Base 2016 = 100 · Máximo histórico: 149.6 (ago)", badge:{cls:"green",text:"▲ +7.1% i.a."}},
+      {label:"IPI General", value:"153.5", bar:"navy", sub:"IPI General — Oct 2026<br>Base 2016 = 100 · Nuevo máximo histórico", badge:{cls:"green",text:"▲ +8.8% i.a."}},
       {label:"Exportaciones", value:"USD 6.723M", small:true, bar:"green", sub:"Exportaciones 9M 2026 — récord histórico<br>Ya superan en 11% todo 2025", badge:{cls:"green",text:"▲ +59.3% i.a."}},
       {label:"Empleo", value:"40.141", small:true, bar:"navy", sub:"Empleo directo formal — Mar 2026<br>993 empresas mineras activas", badge:{cls:"green",text:"▲ +1.2% i.a."}},
       {label:"Inversión 2025", value:"USD 4.026M", small:true, bar:"amber", sub:"Inversión proyectada 2025<br>vs USD 3.986M en 2024", badge:{cls:"green",text:"▲ +1,0%"}}
@@ -32,22 +32,22 @@ window.MACH_DATA = {
     tab0b: [
       {label:"Peso Exportador", value:"8,8%", small:true, bar:"green", sub:"Participación minera en exportaciones<br>totales argentinas — 9M 2026 (7,2% en sep)", badge:{cls:"green",text:"▲ Récord ene–sep"}},
       {label:"Litio — Récord", value:"12.967 t", small:true, bar:"teal", sub:"Dic 2025 — máximo histórico", badge:{cls:"green",text:"▲ +235% vs Feb 2024"}},
-      {label:"Petróleo", value:"185.8", bar:"amber", sub:"Índice Petróleo Sep 2026<br>Pico histórico: 186.1 (ago 2026)", badge:{cls:"green",text:"▲ +15.6% i.a."}},
+      {label:"Petróleo", value:"192.8", bar:"amber", sub:"Índice Petróleo Oct 2026<br>Nuevo pico histórico de la serie", badge:{cls:"green",text:"▲ +13.8% i.a."}},
       {label:"Aporte Tributario", value:"ARS 1.205B", small:true, bar:"navy", sub:"Contribución fiscal 2024", badge:{cls:"green",text:"▲ +19% vs 2023"}}
     ],
     tab1: [
-      {label:"Producción Sep 2026", value:"9.798 t", bar:"teal", sub:"Toneladas métricas — Septiembre 2026<br>Mejor septiembre de la serie", badge:{cls:"green",text:"▲ +6.5% vs Sep 2025"}},
+      {label:"Producción Oct 2026", value:"12.058 t", bar:"teal", sub:"Toneladas métricas — Octubre 2026<br>Mejor octubre de la serie · 2.° mes más alto histórico", badge:{cls:"green",text:"▲ +12.6% vs Oct 2025"}},
       {label:"Pico Histórico", value:"12.967 t", bar:"green", sub:"Dic 2025 — récord absoluto", badge:{cls:"green",text:"▲ Máximo histórico"}},
-      {label:"Crecimiento desde Feb 2024", value:"+153%", bar:"navy", sub:"Feb 2024 → Sep 2026", badge:{cls:"green",text:"▲ 2.° productor mundial"}}
+      {label:"Crecimiento desde Feb 2024", value:"+212%", bar:"navy", sub:"Feb 2024 → Oct 2026", badge:{cls:"green",text:"▲ 2.° productor mundial"}}
     ],
     tab2: [
-      {label:"Petróleo Sep 2026", value:"185.8", bar:"amber", sub:"Vaca Muerta — al borde del pico histórico (186.1)", badge:{cls:"green",text:"▲ +15.6% i.a."}},
-      {label:"Gas Sep 2026", value:"114.3", bar:"blue", sub:"Fin de la meseta invernal — comportamiento estacional", badge:{cls:"green",text:"▲ +3.1% i.a."}},
+      {label:"Petróleo Oct 2026", value:"192.8", bar:"amber", sub:"Vaca Muerta — nuevo pico histórico de la serie", badge:{cls:"green",text:"▲ +13.8% i.a."}},
+      {label:"Gas Oct 2026", value:"112.3", bar:"blue", sub:"Valle estacional post-invierno — patrón habitual", badge:{cls:"green",text:"▲ +9.5% i.a."}},
       {label:"Precio Oro (ref.)", value:"USD 4.319", small:true, bar:"navy", sub:"por onza troy (Sep 2026) — impacto exportaciones", badge:{cls:"red",text:"▼ -2.1% m/m"}}
     ],
     tab3: [
-      {label:"Metalíferos Sep 2026", value:"46.0", bar:"purple", sub:"Operando bajo base 2016 = 100", badge:{cls:"red",text:"▼ -18.1% i.a."}},
-      {label:"Plata y Oro Sep 2026", value:"108.7", bar:"navy-mid", sub:"vs pico 171.9 (Dic 2024)", badge:{cls:"red",text:"▼ -23.7% i.a."}}
+      {label:"Metalíferos Oct 2026", value:"55.0", bar:"purple", sub:"Operando bajo base 2016 = 100 · Rebote mensual desde 46.0", badge:{cls:"red",text:"▼ -10.0% i.a."}},
+      {label:"Plata y Oro Oct 2026", value:"118.4", bar:"navy-mid", sub:"vs pico 171.9 (Dic 2024)", badge:{cls:"red",text:"▼ -16.4% i.a."}}
     ]
   },
 
@@ -59,19 +59,19 @@ window.MACH_DATA = {
   ],
 
   notas: {
-    litio: '<strong>Argentina — 2.° productor mundial de litio.</strong> El índice IPI litio pasó de 177 (feb 2024) a 473 (sep 2026, +15.7% i.a.), con pico histórico de 540 en abr–may 2026. Septiembre marcó 9.798 toneladas (+6.5% i.a.), el mejor septiembre de la serie, recuperando el nivel tras el retroceso estacional de agosto (8.583 t). Ocho proyectos concentran la producción: Fénix, Olaroz y Rincón (Rio Tinto), Cauchari (Lithium Argentina/Ganfeng), Centenario-Ratones (Eramet), Sal de Oro (Posco), Mariana (Ganfeng) y 3Q (Zijin), consolidando al país en el "Triángulo del Litio" junto a Chile y Bolivia.',
-    petroleo: '<strong>Petróleo en zona de máximos históricos</strong> impulsado por el desarrollo sostenido de <strong>Vaca Muerta</strong>: 185.8 en septiembre 2026 (+15.6% i.a.), apenas debajo del pico de 186.1 de agosto. El índice supera en un <strong>86%</strong> la base 2016. Gas con comportamiento estacional marcado: cerró la meseta invernal en 114.3 (+3.1% i.a.), con picos de mayo a agosto. La integración energética, los gasoductos de exportación y el proyecto Argentina LNG son factores clave para el crecimiento sostenido del sector.',
-    metaliferos: 'El sector metalífero general opera por <strong>debajo de la base 2016</strong> (46.0 en sep 2026, -18.1% i.a.), reflejando la madurez de yacimientos existentes. Plata y Oro retrocedió a 108.7 en septiembre (-23.7% i.a.) tras los picos de may–jun 2026 (155.4), aun con precios internacionales elevados del oro (USD 4.319/oz) y la plata (USD 64,6/oz en septiembre). El potencial de crecimiento se concentra en los proyectos del <strong>RIGI</strong>: a la lista se sumó <strong>MARA</strong> (Glencore, USD 4.000M, 200.000 t/año de cobre), junto a Josemaría, Filo del Sol, Los Azules y Taca Taca.'
+    litio: '<strong>Argentina — 2.° productor mundial de litio.</strong> El índice IPI litio pasó de 177 (feb 2024) a 602 (oct 2026, +29.8% i.a.), nuevo máximo histórico de la serie. Octubre marcó 12.058 toneladas (+12.6% i.a.), el mejor octubre registrado y el segundo mes más alto de la historia, solo detrás del récord de diciembre 2025 (12.967 t). Ocho proyectos concentran la producción: Fénix, Olaroz y Rincón (Rio Tinto), Cauchari (Lithium Argentina/Ganfeng), Centenario-Ratones (Eramet), Sal de Oro (Posco), Mariana (Ganfeng) y 3Q (Zijin), consolidando al país en el "Triángulo del Litio" junto a Chile y Bolivia.',
+    petroleo: '<strong>Petróleo en nuevo pico histórico</strong> impulsado por el desarrollo sostenido de <strong>Vaca Muerta</strong>: 192.8 en octubre 2026 (+13.8% i.a.), superando por primera vez la barrera de 190 y el máximo previo de agosto (186.0). El índice supera en un <strong>93%</strong> la base 2016. Gas en valle estacional post-invierno: 112.3 (+9.5% i.a.), con picos de mayo a agosto. La integración energética, los gasoductos de exportación y el proyecto Argentina LNG son factores clave para el crecimiento sostenido del sector.',
+    metaliferos: 'El sector metalífero general opera por <strong>debajo de la base 2016</strong> (55.0 en oct 2026, -10.0% i.a.), aunque con un rebote mensual marcado desde el 46.0 de septiembre. Plata y Oro recuperó a 118.4 en octubre (-16.4% i.a.) tras el mínimo de septiembre (108.7), aun lejos de los picos de may–jun 2026 (155.4) y con precios internacionales elevados del oro (USD 4.319/oz) y la plata (USD 64,6/oz en septiembre). El potencial de crecimiento se concentra en los proyectos del <strong>RIGI</strong>: a la lista se sumó <strong>MARA</strong> (Glencore, USD 4.000M, 200.000 t/año de cobre), junto a Josemaría, Filo del Sol, Los Azules y Taca Taca.'
   },
 
   ticker: [
-    "IPI MINERO SEPTIEMBRE 2026: 146.2 (+7,1% I.A.)",
+    "IPI MINERO OCTUBRE 2026: 153.5 (+8,8% I.A.) — NUEVO MÁXIMO HISTÓRICO",
+    "PETRÓLEO: 192.8 EN OCTUBRE (+13,8% I.A.) — NUEVO PICO HISTÓRICO DE LA SERIE",
+    "LITIO: 12.058 T EN OCTUBRE (+12,6% I.A.) — MEJOR OCTUBRE Y 2.° MES MÁS ALTO HISTÓRICO",
+    "ÍNDICE LITIO: 602.5 EN OCTUBRE (+29,8% I.A.) — RÉCORD ABSOLUTO DE LA SERIE",
     "GLENCORE: MARA APROBADO EN EL RIGI — INVERSIÓN DE USD 4.000M EN CATAMARCA",
     "EXPORTACIONES MINERAS 9M 2026: USD 6.723M — RÉCORD HISTÓRICO (+59% I.A.)",
-    "LITIO: 9.798 T EN SEPTIEMBRE (+6,5% I.A.) — MEJOR SEPTIEMBRE DE LA SERIE",
-    "POSCO INAUGURÓ LA PLANTA II DE SAL DE ORO — MÁS DE USD 2.000M ACUMULADOS",
     "EE.UU. Y ARGENTINA LANZAN EL ANDES-ATLANTIC CORRIDOR: HASTA USD 7.000M DEL EXIM",
-    "PETRÓLEO: 185.8 EN SEPTIEMBRE (+15,6% I.A.) — AL BORDE DEL PICO HISTÓRICO",
     "LITIO CIF ASIA: USD 18.080/T EN SEPTIEMBRE"
   ],
 
